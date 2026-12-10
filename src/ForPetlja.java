@@ -16,11 +16,6 @@ public class ForPetlja {
 
         } */
 
-        //zbrojiti sve parne brojeve od 99 do 201
-        //izračunaj umnožak brojeva između 44 i 55
-
-
-
 
 
 
